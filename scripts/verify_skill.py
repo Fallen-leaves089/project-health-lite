@@ -26,11 +26,14 @@ REQUIRED_FILES = (
     "CHANGELOG.md",
     "docs/PRODUCT.md",
     "references/report-format.md",
+    "references/minimax-audit-protocol.md",
     "references/structural-experience.md",
     "agents/openai.yaml",
+    "scripts/minimax_audit_status.py",
     "scripts/verify_skill.py",
     "tests/acceptance-cases.md",
     "tests/test_contract.py",
+    "tests/test_minimax_audit_status.py",
 )
 TEXT_SUFFIXES = {".md", ".py", ".yaml", ".yml", ".txt", ".json", ".toml", ".example", ".fixture"}
 SPECIAL_TEXT_FILES = {".gitattributes", ".gitignore", "LICENSE", "NOTICE"}
@@ -314,6 +317,7 @@ def write_fixture(root: Path) -> None:
         "CHANGELOG.md": "## 1.2.3 - 2026-01-01\n\n- Test\n",
         "docs/PRODUCT.md": "# Test\n\n`1.2.3`: test\n",
         "references/report-format.md": "# Test\n",
+        "references/minimax-audit-protocol.md": "# Test\n",
         "references/structural-experience.md": "# Test\n",
         "agents/openai.yaml": (
             'interface:\n'
@@ -322,8 +326,10 @@ def write_fixture(root: Path) -> None:
             '  default_prompt: "Use $project-health-lite to test."\n'
         ),
         "scripts/verify_skill.py": "# Placeholder\n",
+        "scripts/minimax_audit_status.py": "# Placeholder\n",
         "tests/acceptance-cases.md": "# Test\n",
         "tests/test_contract.py": "# Test\n",
+        "tests/test_minimax_audit_status.py": "# Test\n",
     }
     for name, content in files.items():
         path = root / name
