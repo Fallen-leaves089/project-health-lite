@@ -5,12 +5,12 @@
 [![Author](https://img.shields.io/badge/author-fallen--leaves-181717?logo=github&logoColor=white)](https://github.com/Fallen-leaves089)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8897--4831-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8897-4831)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/Fallen-leaves089/project-health-lite?label=release)](https://github.com/Fallen-leaves089/project-health-lite/releases/latest)
+[![Download](https://img.shields.io/github/v/release/Fallen-leaves089/project-health-lite?label=download)](https://github.com/Fallen-leaves089/project-health-lite/releases/latest)
 [![Validate](https://img.shields.io/github/actions/workflow/status/Fallen-leaves089/project-health-lite/validate.yml?branch=main&label=validate&logo=github)](https://github.com/Fallen-leaves089/project-health-lite/actions/workflows/validate.yml)
 
-Repository links: [Source](https://github.com/Fallen-leaves089/project-health-lite) · [Releases](https://github.com/Fallen-leaves089/project-health-lite/releases/latest) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/Fallen-leaves089/project-health-lite/issues) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+Repository links: [Source](https://github.com/Fallen-leaves089/project-health-lite) · [Download](https://github.com/Fallen-leaves089/project-health-lite/releases/latest) · [Changelog](CHANGELOG.md) · [Issues](https://github.com/Fallen-leaves089/project-health-lite/issues) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-A lightweight, read-only project checkup skill for people who are not full-time developers or security specialists. It gives a plain-language answer to four questions:
+**Project Health Lite is the plain-language, read-only first-pass edition of the Project Health Agent Skills family.** It is built for people who are not full-time developers or security specialists and gives a plain-language answer to four questions:
 
 - Is this project ready to ship?
 - What should I check before handing it over?
@@ -27,7 +27,7 @@ This is an independent lite edition, not a replacement for the professional [`pr
 
 ## Install
 
-**Recommended: download the zip from the [latest GitHub Release Assets](https://github.com/Fallen-leaves089/project-health-lite/releases/latest).** Set `$version` below to the release shown there (currently `0.4.1`), verify the adjacent `.sha256` file, and extract the archive:
+**Recommended: download the ZIP from the [GitHub download page](https://github.com/Fallen-leaves089/project-health-lite/releases/latest).** Set `$version` below to the release shown there (currently `0.4.1`), verify the adjacent `.sha256` file, and extract the archive:
 
 Windows PowerShell:
 
@@ -188,9 +188,9 @@ Full changelog: [CHANGELOG.md](CHANGELOG.md).
 
 [English](#project-health-lite) | 中文
 
-仓库入口：[源码](https://github.com/Fallen-leaves089/project-health-lite) · [发布下载](https://github.com/Fallen-leaves089/project-health-lite/releases/latest) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/Fallen-leaves089/project-health-lite/issues) · [参与贡献](CONTRIBUTING.md) · [安全策略](SECURITY.md)
+仓库入口：[源码](https://github.com/Fallen-leaves089/project-health-lite) · [下载](https://github.com/Fallen-leaves089/project-health-lite/releases/latest) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/Fallen-leaves089/project-health-lite/issues) · [参与贡献](CONTRIBUTING.md) · [安全策略](SECURITY.md)
 
-给普通人的低门槛项目体检。它用一份说人话的报告回答：
+**Project Health Lite（轻量版）是 Project Health Agent Skills 家族中面向普通人的只读首检版本。** 它用一份说人话的报告回答：
 
 - 这个项目现在能不能上线？
 - 交接前最该看什么？
@@ -205,7 +205,7 @@ Full changelog: [CHANGELOG.md](CHANGELOG.md).
 
 ## 安装
 
-**推荐从 [最新 Releases Assets](https://github.com/Fallen-leaves089/project-health-lite/releases/latest) 下载。** 把下面 `$version` 改成页面显示的版本（当前为 `0.4.1`），下载 zip 和旁边的 `.sha256` 文件，核对哈希后解压：
+**推荐从 [GitHub 下载页](https://github.com/Fallen-leaves089/project-health-lite/releases/latest) 下载。** 把下面 `$version` 改成页面显示的版本（当前为 `0.4.1`），下载 zip 和旁边的 `.sha256` 文件，核对哈希后解压：
 
 Windows PowerShell：
 
