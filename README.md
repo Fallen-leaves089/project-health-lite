@@ -27,7 +27,7 @@ This is an independent lite edition, not a replacement for the professional [`pr
 
 ## Install
 
-**Recommended: download the ZIP from the [GitHub download page](https://github.com/Fallen-leaves089/project-health-lite/releases/latest).** Set `$version` below to the release shown there (currently `0.4.1`), verify the adjacent `.sha256` file, and extract the archive:
+**Recommended: download the ZIP from the [GitHub Release Assets download page](https://github.com/Fallen-leaves089/project-health-lite/releases/latest).** Set `$version` below to the release shown there (currently `0.4.1`), verify the adjacent `.sha256` file, and extract the archive:
 
 Windows PowerShell:
 
